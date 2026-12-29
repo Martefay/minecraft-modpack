@@ -877,7 +877,7 @@ metafile = true
 
 [[files]]
 file = "mods/.index/melody.pw.toml"
-hash = "2255a6115a3a07c9245e81bb074b9a48f585605d6b607f685cf77cf9d6a0546c"
+hash = "ec46552a7ae14a7af08b829e89679d8e64b21ec1e06c6e878e6bf4eeaedee45f"
 metafile = true
 
 [[files]]
@@ -1292,7 +1292,7 @@ hash = "9febf8b545df32137f3ce7f7f5cfeb51594b50cf53ee37c2c0cb5012ca0fc030"
 
 [[files]]
 file = "resourcepacks/.index/pusheen-gui-java.pw.toml"
-hash = "e4ef6100de20a519ea4efff03868fa16ef0524b3acc8a4d1f2e3e28c5bc0c0a6"
+hash = "6012ee94de7953baaf8df86f5a8ed1ca512ff35d8e143604682825113ba64469"
 metafile = true
 
 [[files]]

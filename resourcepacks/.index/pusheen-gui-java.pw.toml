@@ -1,6 +1,6 @@
 filename = '7lPusheen-GUI-fl1.4.2.zip'
 name = 'Pusheen GUI Java'
-side = ''
+side = 'client'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = []
 x-prismlauncher-mc-versions = [
