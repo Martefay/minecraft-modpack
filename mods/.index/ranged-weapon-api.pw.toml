@@ -1,0 +1,21 @@
+filename = 'ranged_weapon_api-fabric-4.0.0+26.3.jar'
+name = 'Ranged Weapon API'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '4.0.0+26.3-fabric'
+
+[download]
+hash = '16b32dbb748d74e110f13d0b7189ed961878647268de282d7a60fb20936763df45a2df8a51a77eb04de6d091aa9faae674efaf06b75a4042614f09082c1555bd'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/AqaIIO6D/versions/5ywtfrkS/ranged_weapon_api-fabric-4.0.0%2B26.3.jar'
+
+[update.modrinth]
+mod-id = 'AqaIIO6D'
+version = '5ywtfrkS'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fRiHVvU7'
+type = 'OPTIONAL'

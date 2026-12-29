@@ -350,7 +350,7 @@ hash = "46c0fcd03c7e6edde96097cc89e497b42472c283f3b7ac1f4891bc2e50e2a8a4"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "82e731a57f92f559b1a7e057a942705e30a1c5b16531be3ca3bdfb40f76d812d"
+hash = "8763ed882189920bf21c0d2ddd7753eddb932ec0559e14ec585bf5eef9aa9079"
 
 [[files]]
 file = "config/highlighter.toml"
@@ -406,7 +406,7 @@ hash = "6361722782edc3d71990a2bb4805816b69826e4e20cbbf113bfc6e0a63d7c32a"
 
 [[files]]
 file = "config/jade/jade.json"
-hash = "ddac0c6d7be8f51af374ad17d4141321e84e7c2e023382faeb6ea5813ef8798b"
+hash = "a17ca7e31e7430fa4a1773a079816102770651bf223e382b958f3136d8dbaadd"
 
 [[files]]
 file = "config/jade/profiles/1/jade.json"
@@ -474,7 +474,7 @@ hash = "a320896290129932963488e41adc5debc37dfb498e9c9a629036d1fa7b2897a2"
 
 [[files]]
 file = "config/jei/world/local/Пушинчики/lookupHistory.json"
-hash = "6d566067ec315bb04c480721bd07be07f9f9f7cbc54aec9870811260b0af0b10"
+hash = "a54a013cedbbd6e5f5fe56ccaa587a0b56d1f88a9c131a9241fb1ba36943b15e"
 
 [[files]]
 file = "config/lambdynlights.toml"
@@ -606,7 +606,7 @@ hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
 
 [[files]]
 file = "config/upgraded-iron-chests-client.properties"
-hash = "3b5afc9d747fb18cd5a9d63cb97c442bca27b8c2822cc7ab2dc88c213cb523a9"
+hash = "7fd424b1910a41ec3c4069c8027c9806c3c7c1203027e887351bb420c52e158a"
 
 [[files]]
 file = "config/upgraded-iron-chests.properties"
@@ -650,7 +650,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "6b631b0688de9fb0f91fe49165002206f6c24be427eb96d88fa72834c122a69a"
+hash = "5953df385d827ca98e2e89d62323c81d59f7626926b02b0a1e3eb27bee048133"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -705,8 +705,32 @@ file = "mods/Jade-mc26.3-Fabric-26.3.5.jar"
 hash = "4899d6c60afa2af859b3a7e0824d0ef6b404f26458f831e3d877faa36be9af1c"
 
 [[files]]
+file = "mods/LegendaryTooltips-26.3-fabric-1.6.3.jar"
+hash = "cf27a8a04fe7ae120f4fde750c563c399ae55131b4d86090e98b19f5ed9ad04f"
+
+[[files]]
+file = "mods/MoogsEndStructures-universal-1.21-2.2.1.jar"
+hash = "cd6c217a9fba06d417274dab549b7578b6ffba0bb92f0a929857b31f922f4ddf"
+
+[[files]]
+file = "mods/MoogsNetherStructures-universal-1.21-3.2.2.jar"
+hash = "95be1a083cfddd093fb928013b6f2484d08d369b3f9504ebbff4015f707efad0"
+
+[[files]]
+file = "mods/MoogsStructureLib-fabric-26.3-4.1.1.jar"
+hash = "125757d318ec2fd88559e6197124735748aa1d1c0ffaa636af54b93e409016e0"
+
+[[files]]
+file = "mods/MoogsVoyagerStructures-universal-1.21-5.2.1.jar"
+hash = "a447541e32ecee3f9649dc6165b241e93db23f9d08e8d8f9e097c180468bff22"
+
+[[files]]
 file = "mods/MouseTweaks-fabric-mc26.3-2.31.jar"
 hash = "7fa35df568c870c45fd144dc9a54139459ded823615dda32bc09d9025831e655"
+
+[[files]]
+file = "mods/ParticleEffects-2.0.1+26.3+fabric.jar"
+hash = "3daa0d8f72ff7202bb1a8e819f4ca444a1de18c2d2be1c66b32a7ada7693f8df"
 
 [[files]]
 file = "mods/Ping-Wheel-1.13.1-fabric-26.3.jar"
@@ -719,6 +743,10 @@ hash = "723f3db9996a258a8cf4c283026eac0f0a78895c2f0b90f2d9e789eb7e4d0be4"
 [[files]]
 file = "mods/PrickleMC-fabric-MC26.3-26.3.0.2.jar"
 hash = "87e1559cdb66684784e25eb08e096f6918e81f6b3c473588a491295ea8bf9682"
+
+[[files]]
+file = "mods/Prism-26.3-fabric-1.1.3.jar"
+hash = "2abadba0325de2e50d428f6275d7c21a67c6b4a3fa3020f06c127f0523e0dbb5"
 
 [[files]]
 file = "mods/almanac-fabric-26.3-1.26.11.1.jar"
@@ -739,6 +767,10 @@ hash = "c139e1e7aeebeb5ab0b09a591f9c12c79685ea2ca2f4f805ee7ac33557b530dc"
 [[files]]
 file = "mods/balm-fabric-26.3-26.3.0.3.jar"
 hash = "58dfb365cf00580abac9be69fbdac0271c7a8ce9d57d2f785933f49b37b18efd"
+
+[[files]]
+file = "mods/better-clouds-1.15.2+26.3-fabric.jar"
+hash = "3785aa32a570caf01e8a2b9cacd1d050f71e19cc99c5b94368f823e937a40c7e"
 
 [[files]]
 file = "mods/bettermounthud-1.3.1.jar"
@@ -785,6 +817,10 @@ file = "mods/easymagic-v26.3.1-mc26.3.x+fabric.jar"
 hash = "c081770bacc9feca4b5b965d0253807ab77fde205b5f28983171885ee233cc36"
 
 [[files]]
+file = "mods/enchantinginfuser-v26.3.1-mc26.3.x+fabric.jar"
+hash = "ca460ba51db92ea350b17b155ebffbf5ee1d9692430a3e653387b1a025b1027a"
+
+[[files]]
 file = "mods/eunomia-fabric-0.3.19+26.3.jar"
 hash = "803c5150850d69104c3830d42013121007dbf2d4c3dbba3bde81b6220f7e346c"
 
@@ -821,6 +857,10 @@ file = "mods/jei-26.3-fabric-31.25.0.136.jar"
 hash = "7665547a829a2a4dc81c642e8b700e8c02e0029d7484853c1313991d112a0cce"
 
 [[files]]
+file = "mods/jewelry-fabric-2.5.2+26.3.jar"
+hash = "2f7ab99b420eba328b99ece349c49078f3ab80959e82a38d14a870aa9dadfe76"
+
+[[files]]
 file = "mods/konkrete_fabric_1.11.1_MC_26.3.jar"
 hash = "5c5e4da4088929ab72859db7dfef88ee5f34e72d0d9322e59f33757a089a773e"
 
@@ -849,6 +889,10 @@ file = "mods/lootr-fabric-26.3-1.25.42.124.jar"
 hash = "96cead3dd6280aa22104c8f87515cb8c6c8a589c0e581a62b0169996ce115f74"
 
 [[files]]
+file = "mods/mcw-holidays-1.1.3-mc26.3fabric.jar"
+hash = "e472f5acf50d9ffae340f22cb41303d261344b68cf423a7d2fe43d75e06bc33d"
+
+[[files]]
 file = "mods/melody_fabric_1.0.17_MC_26.3.jar"
 hash = "c889a455aad7a6bcdc2fabfc690fcf87659f4ae64b4b9fd7a8705b4bdb313c67"
 
@@ -863,6 +907,10 @@ hash = "1c42f85dbc6187899bb56797dfcd99dc00eda0c395a8d8aa980923bdb3e359d0"
 [[files]]
 file = "mods/moreculling-fabric-26.3-1.9.2.jar"
 hash = "6e5cd977c5c588e26535bc03d898c5d2ebd3c204c8b45e2677ffd40b98d8eb3b"
+
+[[files]]
+file = "mods/naturalist-2.1.2-fabric-26.3.jar"
+hash = "70e1514d79e09a5eeb5014cc022ddc23cb31dce8b772cf5fc8b3faa1e437cd48"
 
 [[files]]
 file = "mods/notenoughanimations-fabric-1.12.8-mc26.3.jar"
@@ -885,6 +933,10 @@ file = "mods/random-mod-sizes-26.2.jar"
 hash = "0ad985ad962f4e7cc97956c3dd9a0cb8c024a1b982736915906778ccc681647d"
 
 [[files]]
+file = "mods/ranged_weapon_api-fabric-4.0.0+26.3.jar"
+hash = "61c7551c46ccb078f4278df21a2417c06f02b958b51a55b43160060598a976af"
+
+[[files]]
 file = "mods/rightclickharvest-fabric-4.7.2-26.3.x.jar"
 hash = "cc34b8c23472dff39ea08e35e7e7408a1f03496f0cecab13bddd2b3bb35df82b"
 
@@ -905,6 +957,14 @@ file = "mods/sound-physics-remastered-fabric-1.5.5+26.3.jar"
 hash = "0468675e3cbda308bb273521e1736a0eb175a8d9afe4d3efcac6b9744738642a"
 
 [[files]]
+file = "mods/spell_power-fabric-1.6.2+26.3.jar"
+hash = "df0700ac1ee12caf026975fb774ace28298b501586597e4b2e0083df5757733e"
+
+[[files]]
+file = "mods/structure_pool_api-fabric-1.3.0+26.3.jar"
+hash = "c65feccbb0ba125a04d89545b227205afa070852b0b41827a1d1794bf744e62b"
+
+[[files]]
 file = "mods/supermartijn642configlib-1.1.8a-fabric-mc26.3.jar"
 hash = "42f13d46ea652c7ce32782af7942346139a582698cd10703cab683103e9609bb"
 
@@ -919,6 +979,10 @@ hash = "4b7a7c19e870e3750a916ed7d6a68c18bf60623fd9864a497dd817198e2805ec"
 [[files]]
 file = "mods/trek-B0.6.2.1.jar"
 hash = "75583f53a0aecfce7910bf201315aa8ade9479d1f7705021445783b0b053bc63"
+
+[[files]]
+file = "mods/trinkets-4.2.1+26.3.jar"
+hash = "ded1231c616a9af0a181238ffe041727101179c8df0c52b3054d4d04403e3033"
 
 [[files]]
 file = "mods/upgraded-iron-chests-1.5.2.jar"
@@ -939,6 +1003,10 @@ hash = "9e1c93144a3f7498e546102f6786aea6e4992866c4c5d21bd2e0edb702399153"
 [[files]]
 file = "mods/waystones-fabric-26.3-26.3.0.4.jar"
 hash = "9febf8b545df32137f3ce7f7f5cfeb51594b50cf53ee37c2c0cb5012ca0fc030"
+
+[[files]]
+file = "mods/yet_another_config_lib_v3-3.9.12+26.3-fabric.jar"
+hash = "58f92e6ba2aa8953ef173678f77fb75905f45c60896a9c71b22463baacdd7454"
 
 [[files]]
 file = "resourcepacks/7lPusheen-GUI-fl1.4.2.zip"

@@ -1,5 +1,6 @@
 [
   {"version":1},
+  {"ingredient":{"id":"upgraded-iron-chests:iron_chest"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"travelersbackpack:feeding_upgrade"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"travelersbackpack:blank_upgrade"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:smithing_table"},"type":"item_stack","bookmarkType":"INGREDIENT"},
@@ -19,6 +20,5 @@
   {"ingredient":{"id":"minecraft:angler_pottery_sherd"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"upgraded-iron-chests:diamond_chest"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"upgraded-iron-chests:gold_chest"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"upgraded-iron-chests:iron_chest"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"minecraft:chest"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]
