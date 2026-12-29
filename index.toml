@@ -951,21 +951,3 @@ hash = "ae26a0b2d92ed0802df64e877c1b70ad916bf2f50f02976a5a752fe4f6b7f2d7"
 [[files]]
 file = "resourcepacks/Strawberry_Cafe_UI_26.3.zip"
 hash = "275cdf042382788995f42d19c2589d5988313b41797c9afcd311da9f6c387e47"
-
-[[files]]
-file = "shaderpacks/VECTOR_v1.4.0.zip.txt"
-hash = "0dd76087a657714e45e615759370f47044619585f106e5a068dd9fe847e3424a"
-
-[[files]]
-file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
-hash = "2dd88d221b8877ae4e8c77658aa3ced8fe48b92c42ea355a662d2e925863ff13"
-metafile = true
-
-[[files]]
-file = "shaderpacks/photon-shader.pw.toml"
-hash = "2419764d192b821158da18c6044c3563963dfcccab0624a8603f5602a68922d8"
-metafile = true
-
-[[files]]
-file = "shaderpacks/§aretrovision_v1.80.1.zip.txt"
-hash = "805ae8b33114e55780d245c93250a1327ec58e1fba8a71de01b264132095b939"
