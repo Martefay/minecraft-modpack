@@ -1,0 +1,37 @@
+filename = 'handson_delight-fabric-26.3-1.9.2.jar'
+name = 'Hands-On Delight'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.9.2+26.3-fabric'
+
+[download]
+hash = '3f5b9072c865b1d97a7491d35a4de25b238c3fceb9b43f24e5bb7cf5050ab77ade61e31a5243b1c0e42b880b38769e8e740ae40b1477a58233aa1c8beeaa07fb'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/akw8BJFr/versions/myBk7JYq/handson_delight-fabric-26.3-1.9.2.jar'
+
+[update.modrinth]
+mod-id = 'akw8BJFr'
+version = 'myBk7JYq'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'pyljrXOa'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nfn13YXA'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '7vxePowz'
+type = 'REQUIRED'

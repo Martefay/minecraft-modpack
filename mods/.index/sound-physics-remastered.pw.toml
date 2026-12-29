@@ -1,0 +1,29 @@
+filename = 'sound-physics-remastered-fabric-1.5.5+26.3.jar'
+name = 'Sound Physics Remastered'
+side = 'both'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'fabric-1.5.5+26.3'
+
+[download]
+hash = 'fc3ef434e742216b8f7bd6ba69de83d982e3d7a7494176f2dd96e67eaf705c1bb839f1d775d5e420d39e081e0a5c4d5d4887bbced2966b1e1f4c8a396490861e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/qyVF9oeo/versions/JETFdFk8/sound-physics-remastered-fabric-1.5.5%2B26.3.jar'
+
+[update.modrinth]
+mod-id = 'qyVF9oeo'
+version = 'JETFdFk8'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9eGKb6K1'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'

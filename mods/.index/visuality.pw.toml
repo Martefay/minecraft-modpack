@@ -1,0 +1,25 @@
+filename = 'visuality-0.8.0+26.4.jar'
+name = 'Visuality'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.2', '26.3', '26.4', '26.4.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '0.8.0+26.4'
+
+[download]
+hash = 'dc452f3c94ea38ff9eccae6ad00ec44e12e0a3b8a177f5b13fc90bc33afa9f538ae8de012c02fcc27e5ae9b97ce9590749a01b0305baeb92a6f871e8cc6f2e6d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/rI0hvYcd/versions/uSsqGbKU/visuality-0.8.0%2B26.4.jar'
+
+[update.modrinth]
+mod-id = 'rI0hvYcd'
+version = 'uSsqGbKU'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

@@ -1,0 +1,51 @@
+{
+  "neteaseBaseUrl": "https://mycelis.dpdns.org/",
+  "apiMode": "auto",
+  "bgmPlaylistId": "18481322122",
+  "proxy": "",
+  "useSystemProxy": true,
+  "preferIpv4": true,
+  "allowCustomServer": true,
+  "allowSongRequest": true,
+  "allowPlaylistRequest": true,
+  "autoAdvance": true,
+  "announceQueueChanges": true,
+  "showLoadingHints": true,
+  "showLyrics": true,
+  "connectTimeoutSeconds": 10,
+  "readTimeoutSeconds": 20,
+  "searchLimit": 8,
+  "maxQueueSize": 40,
+  "maxSongsPerPlayer": 5,
+  "playlistQueueLimit": 20,
+  "queueCacheSize": 3,
+  "voteSkipPercent": 0.6,
+  "enableLootMusicDiscs": true,
+  "lootMusicDiscChance": 0.3,
+  "lootMusicDiscCount": 1,
+  "client": {
+    "bgmVolume": 0.02640845070422535,
+    "enableNetworkBgm": true
+  },
+  "glass": {
+    "opacity": 0.0,
+    "blur": 0.12804878048780488,
+    "shadow": false,
+    "themeColor": "FF375F",
+    "refraction": 30.0,
+    "dispersion": 0.65,
+    "centerDispersion": 6.4,
+    "aDistance": 5.0,
+    "contraRatio": 0.62,
+    "shrink": 7.34
+  },
+  "idle": {
+    "enabled": true,
+    "effect": "liquid",
+    "filter": "none",
+    "delaySeconds": 60,
+    "intensity": 1.0,
+    "lyricScale": 1.002439024390244,
+    "showLyrics": true
+  }
+}

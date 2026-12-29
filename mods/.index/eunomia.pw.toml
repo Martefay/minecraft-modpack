@@ -1,0 +1,21 @@
+filename = 'eunomia-fabric-0.3.19+26.3.jar'
+name = 'Eunomia'
+side = 'both'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'fab-26.3-0.3.19'
+
+[download]
+hash = '180720743226890d90af16bb8e76c9f528e821480200268b2dfa674135813a1bfd3b7935811b76bd3a8853e273b130f3c2cdb93a39af0a52d6f4a3e1b4714dc4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/BvzQw4wL/versions/2EJHmCx8/eunomia-fabric-0.3.19%2B26.3.jar'
+
+[update.modrinth]
+mod-id = 'BvzQw4wL'
+version = '2EJHmCx8'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Vebnzrzj'
+type = 'OPTIONAL'

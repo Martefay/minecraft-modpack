@@ -1,0 +1,18 @@
+filename = 'random-mod-sizes-26.2.jar'
+name = 'Random mob sizes'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.2', '26.3', '26.4' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '26.2+mod'
+
+[download]
+hash = 'ebeeee6c0144a967ae64e63d14359a0972ad54d01be647d010678977b106dfc0ccef63b92fc2ed5b5e9e9ff14cafb23ea157a07b7323a8f869dc5a258388f959'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ayO2eqEc/versions/QB6Wms7t/random-mod-sizes-26.2.jar'
+
+[update.modrinth]
+mod-id = 'ayO2eqEc'
+version = 'QB6Wms7t'

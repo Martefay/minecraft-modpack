@@ -1,0 +1,25 @@
+filename = 'durabilitytooltip-1.3.0-fabric-mc26.3.jar'
+name = 'Durability Tooltip'
+side = 'client'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.3.0-fabric-mc26.3'
+
+[download]
+hash = 'e28b3f1e93131e062c1d3ed8dd8fbc05730f33ae84482a2909dbc583956993bb59e48bebc3b7fe767ac01fc89f86cd01098ab1f3abcb790834efade6f1cab8b2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/smUP7V3r/versions/PCdn2hta/durabilitytooltip-1.3.0-fabric-mc26.3.jar'
+
+[update.modrinth]
+mod-id = 'smUP7V3r'
+version = 'PCdn2hta'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LN9BxssP'
+type = 'REQUIRED'

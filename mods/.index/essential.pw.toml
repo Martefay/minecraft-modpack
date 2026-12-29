@@ -1,0 +1,18 @@
+filename = 'Essential_1-5-2_fabric_26-3.jar'
+name = 'Essential Mod'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.5.2'
+
+[download]
+hash = 'f08d074c85958654182d4de0bbb8ad250f7fe4bb1808015799745e9257104f4a0e64d9a844dd0bbc0269d0a86adf462e94c3e7634438b5aa0f34642ce0ada02a'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/k2ZPuTBm/versions/zwAMiQ2J/Essential_1-5-2_fabric_26-3.jar'
+
+[update.modrinth]
+mod-id = 'k2ZPuTBm'
+version = 'zwAMiQ2J'

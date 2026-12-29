@@ -1,0 +1,105 @@
+type = fancymenu_layout
+
+layout-meta {
+ identifier = %fancymenu:universal_layout%
+ render_custom_elements_behind_vanilla = true
+ last_edited_time = 1798295851854
+ is_enabled = true
+ randommode = false
+ randomgroup = 1
+ randomonlyfirsttime = false
+ layout_index = 0
+ [loading_requirement_container_meta:a2d41380-83d9-486c-ac53-4d4bd1890165-1798295851854] = [groups:][instances:]
+}
+
+menu_background {
+ image_path = [source:local]/config/fancymenu/assets/cozy/menu.png
+ slide = false
+ repeat_texture = false
+ parallax = false
+ parallax_intensity = 0.02
+ invert_parallax = false
+ restart_animated_on_menu_load = false
+ instance_identifier = efba3994-54bf-4208-87bf-6152218139ea-1798295851854
+ background_type = image
+}
+
+customization {
+ action = backgroundoptions
+ keepaspectratio = false
+}
+
+scroll_list_customization {
+ preserve_scroll_list_header_footer_aspect_ratio = true
+ render_scroll_list_header_shadow = false
+ render_scroll_list_footer_shadow = false
+ show_scroll_list_header_footer_preview_in_editor = false
+ repeat_scroll_list_header_texture = false
+ repeat_scroll_list_footer_texture = false
+ show_screen_background_overlay_on_custom_background = false
+ apply_vanilla_background_blur = false
+}
+
+layout_action_executable_blocks {
+}
+
+element {
+ button_element_executable_block_identifier = b9077fdd-d6cb-48ab-8fc0-27025dd9dcf0-1798295851854
+ [executable_block:b9077fdd-d6cb-48ab-8fc0-27025dd9dcf0-1798295851854][type:generic] = [executables:]
+ backgroundnormal = [source:local]/config/fancymenu/assets/cozy/button_normal.png
+ backgroundhovered = [source:local]/config/fancymenu/assets/cozy/button_hover.png
+ backgroundinactive = [source:local]/config/fancymenu/assets/cozy/button_inactive.png
+ restartbackgroundanimations = true
+ loopbackgroundanimations = true
+ nine_slice_custom_background = true
+ nine_slice_border_x = 6
+ nine_slice_border_y = 6
+ label = 
+ navigatable = false
+ widget_active_state_requirement_container_identifier = 17e19bce-6009-4403-a009-71a9186b9739-1798295851854
+ [loading_requirement_container_meta:17e19bce-6009-4403-a009-71a9186b9739-1798295851854] = [groups:][instances:]
+ is_template = true
+ template_apply_width = false
+ template_apply_height = false
+ template_apply_posx = false
+ template_apply_posy = false
+ template_apply_opacity = false
+ template_apply_visibility = false
+ template_apply_label = false
+ template_share_with = buttons
+ nine_slice_slider_handle = false
+ nine_slice_slider_handle_border_x = 3
+ nine_slice_slider_handle_border_y = 3
+ element_type = custom_button
+ instance_identifier = 08f04f23-fb29-4bef-b8fb-1ea97352a8fb-1798295851854
+ custom_element_layer_name = Cozy button template
+ appearance_delay = no_delay
+ appearance_delay_seconds = 1.0
+ fade_in_v2 = no_fading
+ fade_in_speed = 1.0
+ fade_out = no_fading
+ fade_out_speed = 1.0
+ base_opacity = 1.0
+ auto_sizing = false
+ auto_sizing_base_screen_width = 0
+ auto_sizing_base_screen_height = 0
+ sticky_anchor = false
+ anchor_point = top-left
+ x = 8
+ y = 28
+ width = 140
+ height = 20
+ stretch_x = false
+ stretch_y = false
+ stay_on_screen = true
+ element_loading_requirement_container_identifier = e6f46be4-4e51-4f6d-9cf1-5e4554611818-1798295851854
+ [loading_requirement_container_meta:e6f46be4-4e51-4f6d-9cf1-5e4554611818-1798295851854] = [groups:][instances:]
+ enable_parallax = false
+ parallax_intensity_v2 = 0.5
+ invert_parallax = false
+ animated_offset_x = 0
+ animated_offset_y = 0
+ load_once_per_session = false
+ in_editor_color = #E9A1AEFF
+ layer_hidden_in_editor = false
+}
