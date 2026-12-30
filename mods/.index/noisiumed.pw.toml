@@ -1,0 +1,18 @@
+filename = 'noisiumed-fabric-3.1.0+mc26.3.jar'
+name = 'Noisiumed'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.1.0'
+
+[download]
+hash = '6cb101d240d591ac4d2c37a3d08d3456f1331ec5af030aaea82f5844e8c7179ed3ac6d3283e12488fbb11317d88f30853047908d0b4c710b1289fa4f7a4bc617'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/M8MasaZG/versions/Is85h1e8/noisiumed-fabric-3.1.0%2Bmc26.3.jar'
+
+[update.modrinth]
+mod-id = 'M8MasaZG'
+version = 'Is85h1e8'

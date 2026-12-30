@@ -1,4 +1,5 @@
 [
   {"version":3},
-  {"ingredient":{"id":"minecraft:oak_log"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+  {"ingredient":{"id":"minecraft:oak_log"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:soul_lantern"},"type":"item_stack","bookmarkType":"INGREDIENT"}
 ]

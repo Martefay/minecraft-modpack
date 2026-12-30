@@ -1,0 +1,25 @@
+filename = 'xaeroworldmap-fabric-26.3-1.47.10.jar'
+name = "Xaero's World Map"
+side = 'both'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'fabric-26.3-1.47.10'
+
+[download]
+hash = 'dfef772793b95af273bb2cc3a5e577f1c49c8a23acc242ec6be30e9533b61608006ef15f701844b2366e94554f0d50427dfa9566c5957e66d6f791a7b60de309'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/NcUtCpym/versions/xmFrv3cZ/xaeroworldmap-fabric-26.3-1.47.10.jar'
+
+[update.modrinth]
+mod-id = 'NcUtCpym'
+version = 'xmFrv3cZ'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'gF3BGWvG'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

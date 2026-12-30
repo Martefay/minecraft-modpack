@@ -1,0 +1,29 @@
+filename = 'EverlastingWinter-1.2.0-Fabric-mc26.1.2.jar'
+name = 'Everlasting Winter - Eternal Snow'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2', '26.2', '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2.0-Fabric-mc26.1.2'
+
+[download]
+hash = '53a28e78f34a35a1f2f430da6bdb8e66c853570db77f16d45b9c1bb9903013be0d939dff4cfc70a568a114a4b79f019cd4fae30cf3887c234cb9c85a25141ea8'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/9fiQr9Gs/versions/vSVPpscu/EverlastingWinter-1.2.0-Fabric-mc26.1.2.jar'
+
+[update.modrinth]
+mod-id = '9fiQr9Gs'
+version = 'vSVPpscu'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

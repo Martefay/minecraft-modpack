@@ -1,0 +1,29 @@
+filename = 'A Very Minecraft Christmas 1.4.0 - 26.3.zip'
+name = 'A Very Minecraft Christmas'
+side = 'client'
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '26.3', '26.4', '26.4.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.4.0'
+
+[download]
+hash = '5c2f0fad469044f769b0a658ec7e11761986b82510c5444e8551d5d0f9ba0805dbc68bf55f9cf2860d183ba7681147c4c548e54446761374e0dfa8f055078950'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/BXBRe04Q/versions/u2mSAkug/A Very Minecraft Christmas 1.4.0 - 26.3.zip'
+
+[update.modrinth]
+mod-id = 'BXBRe04Q'
+version = 'u2mSAkug'
+
+[[x-prismlauncher-dependencies]]
+addonId = '4I1XuqiY'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1IjD5062'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'BVzZfTc1'
+type = 'REQUIRED'

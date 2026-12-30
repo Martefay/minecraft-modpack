@@ -1,0 +1,43 @@
+filename = 'Animated Axolotl Totem - Colour Options.zip'
+name = 'Animated Axolotl Totem'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [
+    '1.20',
+    '1.20.1',
+    '1.20.2',
+    '1.20.3',
+    '1.20.4',
+    '1.20.5',
+    '1.20.6',
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11',
+    '26.1',
+    '26.1.1',
+    '26.1.2',
+    '26.2',
+    '26.3'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.0'
+
+[download]
+hash = '9834fc118e36821569d3b9f9bef76c8929fbf97e0a78e64937d8017bbe7de6e810da7b85dcb94e43ce732cc93ff94c87463c8478771035d2e921fd59205c7e85'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/TYZcA80w/versions/i8xZCpiF/Animated Axolotl Totem - Colour Options.zip'
+
+[update.modrinth]
+mod-id = 'TYZcA80w'
+version = 'i8xZCpiF'

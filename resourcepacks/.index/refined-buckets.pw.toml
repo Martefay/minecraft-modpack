@@ -1,0 +1,18 @@
+filename = 'Refined Buckets 3.0.zip'
+name = 'Refined Buckets'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [ '1.20.1', '1.21.1', '1.21.5', '1.21.11', '26.1.2', '26.2', '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.0'
+
+[download]
+hash = '3b9c7f2eb699267cbb311563bb6864331aebec989fb6be81acd2000f96883849d29d96d584c26ffc4ff2fd29c41f7175d9ef8dd794b28578449596ec7c7173ab'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/l2nl8HQJ/versions/3xfWCDi5/Refined Buckets 3.0.zip'
+
+[update.modrinth]
+mod-id = 'l2nl8HQJ'
+version = '3xfWCDi5'

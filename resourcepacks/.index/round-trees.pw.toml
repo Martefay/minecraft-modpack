@@ -1,0 +1,45 @@
+filename = 'Round-Trees-8.4.zip'
+name = 'Round Trees'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-mc-versions = [
+    '1.20',
+    '1.20.1',
+    '1.20.2',
+    '1.20.3',
+    '1.20.4',
+    '1.20.5',
+    '1.20.6',
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11',
+    '26.1',
+    '26.1.1',
+    '26.1.2',
+    '26.2',
+    '26.3',
+    '26.4',
+    '26.4.1'
+]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '8.4'
+
+[download]
+hash = '63d84b7077e17bb9cb7d82a5b7e99881859b8e8ef575af6a43676beed6f77d3c98d45c59c46d52382faf7f7c25089ac28707f51b0dfd20a5e9f4c50ededa3662'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/XlqZTP4W/versions/pHtiPJzi/Round-Trees-8.4.zip'
+
+[update.modrinth]
+mod-id = 'XlqZTP4W'
+version = 'pHtiPJzi'

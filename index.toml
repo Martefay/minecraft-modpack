@@ -21,6 +21,18 @@ file = "config/armor-hider.json"
 hash = "c6770c73a747f98d9c26bf3133d30ee1956b13783159a6adb80581cf061375dd"
 
 [[files]]
+file = "config/betterclouds-v1.json"
+hash = "1b7ae4efcd84b87b3fc6ddc9770f14562b10a16604e5f5374fcd185700cc8274"
+
+[[files]]
+file = "config/camerapture.client.json"
+hash = "26f21b1486d7be53e2c85a5a127e070f005d1e0977cd2c3f5d6a9551ef1934b3"
+
+[[files]]
+file = "config/camerapture.server.json"
+hash = "401c518648e56f8769e5516fd8736d6e18a793044bddd0d6a75d05edb45931ba"
+
+[[files]]
 file = "config/carryon-client.json"
 hash = "9909d01cf9427ea5d70a66b5c52d2fb7c5e414d410c2e20ae58460661e780de5"
 
@@ -31,6 +43,10 @@ hash = "56b8138db80e9f9e1b4247526fd637e7a7b72555049ddc6d1d0be1735e7aeb7c"
 [[files]]
 file = "config/chatanimation.json"
 hash = "b0fa9ec5d41f666fa2c770bb2bde4753cbeeef76909f4765d6ebbf5683c4ae58"
+
+[[files]]
+file = "config/continuity.json"
+hash = "28eaff624c99a24e49882e5f56496a9e0f55e9a25e583e9313b0360494810b65"
 
 [[files]]
 file = "config/creativecore-client.json"
@@ -49,6 +65,22 @@ file = "config/cristellib/built_in_packs.json5"
 hash = "76120cb769b1303ffdbd30a197e01e69692a9c111eb818a3b5a5272925343364"
 
 [[files]]
+file = "config/cristellib/mes/structure_placement_config.json5"
+hash = "5ecf0552294b6ee6ff67b349106e703d156f57d1edb2f77bbc4d8cf525f8800f"
+
+[[files]]
+file = "config/cristellib/mes/structure_toggle_config.json5"
+hash = "c7a9c336655a7d97615b557568c57e6a8b78aab390a8cc6d0a7b285f58305137"
+
+[[files]]
+file = "config/cristellib/mns/structure_placement_config.json5"
+hash = "30a06ebe97b666523b82528bb36ce5253fe22961ad120ba71e8f0ade28d08641"
+
+[[files]]
+file = "config/cristellib/mns/structure_toggle_config.json5"
+hash = "763a7ad6377110ac6ec6d05417978280916cd94051ffcab35503573434cd39d5"
+
+[[files]]
 file = "config/cristellib/mr_trek/structure_placement_config.json5"
 hash = "be5f01665d54b0f82ca82d44fcd635d734a30345670822b5ae7dff46f39ff973"
 
@@ -57,8 +89,28 @@ file = "config/cristellib/mr_trek/structure_toggle_config.json5"
 hash = "9a5132d1d4fed3315226a4566dc3025acaf0131256af1e666c614938ee470965"
 
 [[files]]
+file = "config/cristellib/mvs/structure_placement_config.json5"
+hash = "a6a1532d877c3eee59c4194c8ac9a1bc94d3834ae366ca8d2417ea39c628be61"
+
+[[files]]
+file = "config/cristellib/mvs/structure_toggle_config.json5"
+hash = "9cdabb1c20da2f6c441f481d781d0b8535a25f877942f452685178d5a593a68c"
+
+[[files]]
 file = "config/cutthrough-client.toml"
 hash = "0f1e7df65dc4fcff84594a708ebed689598dd05dec4cfca38e9f807ca817c5c0"
+
+[[files]]
+file = "config/decorationx_christmas_mobs.properties"
+hash = "926824e213a0272632972e99e46c96c08830a279dfe4e508cd05785b5c506042"
+
+[[files]]
+file = "config/decorationx_christmas_mobs_client.properties"
+hash = "08908c779de7e0f05aa7d505e060e8f09bb4247ef9e97136091e054864bc696d"
+
+[[files]]
+file = "config/decorationx_christmas_snowball.json"
+hash = "70cefbec5e705e45ff41a522bcf7ba25582ad8ae0ad28334777f3941f0f54002"
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
@@ -89,6 +141,10 @@ file = "config/easymagic-server.toml"
 hash = "050decfb7706e3d3e115e2760c471e301824300a4a6b7570c5bb97bda8ff3ede"
 
 [[files]]
+file = "config/enchantinginfuser-server.toml"
+hash = "77a42b120d8e3af1d27f9a5c9f6d248cb7503beaaf0ac975c6929ce5a98f3132"
+
+[[files]]
 file = "config/enchdesc.json"
 hash = "4fb5cb608bfd085f88021026cdd43a65b79e09271a8881f75c46e19c3f00736c"
 
@@ -99,6 +155,10 @@ hash = "245ca2754a427cbbaf3249b3ec5b029e4b2119d6cd5c62c7b39e0f602b98d04a"
 [[files]]
 file = "config/eunomia-server.json"
 hash = "245ca2754a427cbbaf3249b3ec5b029e4b2119d6cd5c62c7b39e0f602b98d04a"
+
+[[files]]
+file = "config/everlastingwinter.json5"
+hash = "6c8fe945e5043569b7f62b48d500e089dd1ee6040a47de08ed0289b5447fae85"
 
 [[files]]
 file = "config/fancymenu/animation_controller_states.json"
@@ -337,6 +397,10 @@ file = "config/farmersdelight-common.json"
 hash = "8e7f960bd009467ebb1bce9c1d86eca8ada8abab4a039b4b8e208ff7b83c618f"
 
 [[files]]
+file = "config/footstepstrail.json"
+hash = "61a89399e02ec5d9e6d885c007cdb683ad6a549f72c89e8a2e49b65b06ba856a"
+
+[[files]]
 file = "config/forgeconfigapiport.toml"
 hash = "40dbe5b348f89b8ded62bcdfe32807ffc3e78fa8e0f81607a739580019fe5450"
 
@@ -350,7 +414,7 @@ hash = "46c0fcd03c7e6edde96097cc89e497b42472c283f3b7ac1f4891bc2e50e2a8a4"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "8763ed882189920bf21c0d2ddd7753eddb932ec0559e14ec585bf5eef9aa9079"
+hash = "4fe03303c7114381aa5f78e90887fdc9a212d3fa9a230bdaddcb93b799afc7ae"
 
 [[files]]
 file = "config/highlighter.toml"
@@ -454,7 +518,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "334b2ea34c16cb2e596a6294c2bcff8bad6b586baf3e15715b2267121fb7f9ca"
+hash = "1670ac9044f0f3b683ccf73a3c7c61dab4239b15b5f67a15d871cd5068e87955"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -470,11 +534,23 @@ hash = "8d8225fc76ea4918d7847badf319ec4d0fca4263e12f6df56f9aa5025403f117"
 
 [[files]]
 file = "config/jei/world/local/Пушинчики/bookmarks.json"
-hash = "a320896290129932963488e41adc5debc37dfb498e9c9a629036d1fa7b2897a2"
+hash = "d32d25d85189559f598ee49c4ebe3e0064bc52e972f07756057598542e19b620"
 
 [[files]]
 file = "config/jei/world/local/Пушинчики/lookupHistory.json"
 hash = "a54a013cedbbd6e5f5fe56ccaa587a0b56d1f88a9c131a9241fb1ba36943b15e"
+
+[[files]]
+file = "config/jewelry/features.json"
+hash = "22b6e98c3e691c3e67adf9e278c33cda9b400d3a715936079c4682452b31a839"
+
+[[files]]
+file = "config/jewelry/items_v9.json"
+hash = "848084ea45f0e84d52ebb0fbac86ddc0622dfc72aea9c4a32b1927ac41be5f45"
+
+[[files]]
+file = "config/jewelry/villages.json"
+hash = "3a0ad1c6bf844e60952867bbb67ebac157ce720a9904362b4a26d6048096a5f8"
 
 [[files]]
 file = "config/lambdynlights.toml"
@@ -483,6 +559,10 @@ hash = "fdd6958ff17541c8d1c891bd1602088bb6888f41229e966387a07311f32ec6d9"
 [[files]]
 file = "config/leavesbegone-server.toml"
 hash = "524db67131a76c6d00d384de3917ac4a13c88eb42628b051d5b3c0a02cba0cfd"
+
+[[files]]
+file = "config/legendarytooltips.toml"
+hash = "989f4a2417de137009d2c0d5b053a07b4009cdabe33064ebfd7b73748fbc9b97"
 
 [[files]]
 file = "config/letmedespawn/letmedespawn.json5"
@@ -505,8 +585,20 @@ file = "config/minecraft-music-player.json"
 hash = "e8cee594487a864e90ad9f41266187fa020804c16e58bf7f65c0d96a3c919b26"
 
 [[files]]
+file = "config/moogs_structures.json"
+hash = "6fafedb904a99a91551c204df0cd715e222c73b7003f85d2a3dfc8a2414080d6"
+
+[[files]]
 file = "config/moreculling.toml"
 hash = "976a76d9aeb5c7e9c2a2293dfd1b38a850c20948ffaf813221868089e2fa0953"
+
+[[files]]
+file = "config/naturalist-client.properties"
+hash = "03b873ab9e7d018faf69a20458f530a4690587f7b640404077208a66a6ebf6dc"
+
+[[files]]
+file = "config/naturalist-server.properties"
+hash = "1426f6db38b6e823f3f3e8388c3276d9b21467990ab28debaaddfb79c3f89249"
 
 [[files]]
 file = "config/notenoughanimations.json"
@@ -519,6 +611,10 @@ hash = "9f78cd6740c669aceea023504efd2e600168af4bb41c2f0b12caa9988384b609"
 [[files]]
 file = "config/particle_core_disabled_optimizations_v2.json"
 hash = "3d731115173b34dd0fe9de6f52fa14dc271c848495a52f66c0016e24150f59d6"
+
+[[files]]
+file = "config/particle_effects.json5"
+hash = "d8e4194f91f8f374d89cd84d06a68dd4e3bef91a655d18330acc99842157df21"
 
 [[files]]
 file = "config/piggyback.toml"
@@ -570,11 +666,15 @@ hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "0b119701eb58d4e9dc636df02e35a241d173c06e6394e8f079d42d7fe3f762ad"
+hash = "ffcdce0bf4f7d4732d1a55aa916a11f7e109138138092d31961b61b1fbf65d94"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
 hash = "d29dede3f214ee4b1aa03314f92c3f973c21ee6e26d173eba3d01a2083237b6d"
+
+[[files]]
+file = "config/spell_power/attributes.json"
+hash = "d9dac360395eece6921915a07db4743ed9cbfc0f4bb747c780b6484c2299b04e"
 
 [[files]]
 file = "config/towns_and_towers/structure_enable_or_disable_new.json5"
@@ -605,8 +705,12 @@ file = "config/trender.json"
 hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
 
 [[files]]
+file = "config/trinkets.json"
+hash = "0b23e8459020ef90f8c9cbe404c08170c19c1fde8a197972dd924504b70c4445"
+
+[[files]]
 file = "config/upgraded-iron-chests-client.properties"
-hash = "7fd424b1910a41ec3c4069c8027c9806c3c7c1203027e887351bb420c52e158a"
+hash = "0b3e19fb2181aa48b5ec5f2a263301c87c95d35433f6b008ae699f9f7f9553b3"
 
 [[files]]
 file = "config/upgraded-iron-chests.properties"
@@ -650,7 +754,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "5953df385d827ca98e2e89d62323c81d59f7626926b02b0a1e3eb27bee048133"
+hash = "6b631b0688de9fb0f91fe49165002206f6c24be427eb96d88fa72834c122a69a"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -659,6 +763,86 @@ hash = "d4da098ca6c7a48745c9c76720365b16329719ec38f6d80fd1a8e0b9be7870d0"
 [[files]]
 file = "config/waystones-common.toml"
 hash = "a6be924fac2f6d5652ffca4a654004b6b9529913925384a34019aa7b89d06a2e"
+
+[[files]]
+file = "config/xaero/lib/client.cfg"
+hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+
+[[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+
+[[files]]
+file = "config/xaero/lib/profiles/default.cfg"
+hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+
+[[files]]
+file = "config/xaero/lib/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaero/minimap/client.cfg"
+hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
+
+[[files]]
+file = "config/xaero/minimap/common.cfg"
+hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_client.json"
+hash = "b3844b0ab0a24cf6a8bd510093855445d4a624ba0646d71780e1e25d9e13315f"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_server.json"
+hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "f1ff62b22cfc97486d00e8bd3367a3207f0a8da235e7b365c5aa2a54e3f8dc25"
+
+[[files]]
+file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+hash = "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6"
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaero/world-map/client.cfg"
+hash = "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d"
+
+[[files]]
+file = "config/xaero/world-map/common.cfg"
+hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+
+[[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf"
+
+[[files]]
+file = "config/xaero/world-map/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaerohud.txt"
+hash = "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c"
+
+[[files]]
+file = "config/xaeropatreon.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/xmmp-server.toml"
+hash = "011d2e9efe36f2540269bb6519e101c07dbb08f3a6b579045c924d5b6f3a4b89"
+
+[[files]]
+file = "config/xmmp.toml"
+hash = "2986d52002af3ba0c7d8d5bb52e01f11cc0798f82a954207fd9cde27b6b72aca"
+
+[[files]]
+file = "config/yacl.json5"
+hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 
 [[files]]
 file = "mods/AmbientSounds_FABRIC_v6.3.11_mc26.3.jar"
@@ -681,6 +865,10 @@ file = "mods/Essential_1-5-2_fabric_26-3.jar"
 hash = "b21c76c9ec522c020671505c0783004d75fa33299b8873f2aaad46b83dcfbeaa"
 
 [[files]]
+file = "mods/EverlastingWinter-1.2.0-Fabric-mc26.1.2.jar"
+hash = "051e65c93854441c716ba96475ee64842b730258503f5cb6ac1c686e4386c837"
+
+[[files]]
 file = "mods/FarmersDelight-26.3-3.6.32+refabricated.jar"
 hash = "d79fdaecdd6cbcfc1e5bbaa1d8c2f05257d406585dfbba75f1b280ef71ee5361"
 
@@ -695,6 +883,10 @@ hash = "8aee4e78fce0e5b50f6bca30902eaefd5f4e6675c2ddd88413c8140b26c44de6"
 [[files]]
 file = "mods/Iceberg-26.3-fabric-1.4.3.1.jar"
 hash = "9d725cc2790c072619bf58846089f33615292af914bcd7b195cda4c5ae07387e"
+
+[[files]]
+file = "mods/ImmediatelyFast-Fabric-1.17.2+26.3.jar"
+hash = "8a352b89a4c855203dc6e541242e545519b3963947c78b9dc312bbd2fecc898b"
 
 [[files]]
 file = "mods/InventoryProfilesNext-fabric-26.3-2.3.8.jar"
@@ -777,6 +969,10 @@ file = "mods/bettermounthud-1.3.1.jar"
 hash = "3d4f56c46e61e86ecd5f411809a01af7c40b25aead6791b716befcf33e1e3336"
 
 [[files]]
+file = "mods/camerapture-1.10.15+mc26.3.jar"
+hash = "40692f681a601f7597fae48a6874bcf2109c0e49bffadf037cb1a5784496db24"
+
+[[files]]
 file = "mods/carryon-fabric-26.3-2.12.4.jar"
 hash = "7798a2f30b51634021e89688764172b4476f6115284fdc5713e1a600cde7ee38"
 
@@ -799,6 +995,10 @@ hash = "69e03ac9c1bf853f22d594d853baa3c10c0219aff8a90c21aed05596b57f2960"
 [[files]]
 file = "mods/cutthrough-v26.3.0-mc26.3.x+fabric.jar"
 hash = "5631d14d96c924cb61dd6bf10633a9d450a53ffda06ecdf545b3e7b96a3b5909"
+
+[[files]]
+file = "mods/decorationx_christmas-1.3.0+fabric-26.3.jar"
+hash = "26c29196ef50c8f08afc7f6b27376708396568b27e05291473eb1cf624fd5914"
 
 [[files]]
 file = "mods/diegesis-fabric-26.3-1.0.0-beta.29.jar"
@@ -835,6 +1035,14 @@ hash = "fbdbf5286ab9d65fedb49e6e01c15e338ae303eb7b9d8c7423d0a9bcfe526ef9"
 [[files]]
 file = "mods/faewulf_lib-fabric-26.3-1.4.0.jar"
 hash = "556b293180634de7f77297df818f9a5f0a7245d7a8e45bd98f74db0279175620"
+
+[[files]]
+file = "mods/ferritecore-9.0.0-fabric.jar"
+hash = "213966c72ed967acc7392beb28a866fba301ff56b9976c2e7801c2db7de6bf22"
+
+[[files]]
+file = "mods/footsteps-trail 1.5.6 26.3-fabric.jar"
+hash = "9e680861e6d5c5423ef4a663cfc5b433fe5722835bb76d9c354b87c304704029"
 
 [[files]]
 file = "mods/fzzy_config-0.7.7+fix3+26.3.jar"
@@ -885,6 +1093,10 @@ file = "mods/libIPN-fabric-26.3-6.9.0.jar"
 hash = "da8cee972731b25921897c55239793ac27729a57438bcf31a32a2e23036c3da0"
 
 [[files]]
+file = "mods/lithium-fabric-0.26.6+mc26.3.jar"
+hash = "1105ac94bed633f32e5d79de00139dd2425dca322ba6da74550aceaa889695af"
+
+[[files]]
 file = "mods/lootr-fabric-26.3-1.25.42.124.jar"
 hash = "96cead3dd6280aa22104c8f87515cb8c6c8a589c0e581a62b0169996ce115f74"
 
@@ -905,12 +1117,20 @@ file = "mods/minecraft-music-player-2.3.0-fabricmc26.3.jar"
 hash = "1c42f85dbc6187899bb56797dfcd99dc00eda0c395a8d8aa980923bdb3e359d0"
 
 [[files]]
+file = "mods/modernfix-fabric-5.29.1-build.2+mc26.3.jar"
+hash = "f2a869e96bf1a84e2ccfc20ddb1f60a37bda569ff17970eafc0a86608b16116b"
+
+[[files]]
 file = "mods/moreculling-fabric-26.3-1.9.2.jar"
 hash = "6e5cd977c5c588e26535bc03d898c5d2ebd3c204c8b45e2677ffd40b98d8eb3b"
 
 [[files]]
 file = "mods/naturalist-2.1.2-fabric-26.3.jar"
 hash = "70e1514d79e09a5eeb5014cc022ddc23cb31dce8b772cf5fc8b3faa1e437cd48"
+
+[[files]]
+file = "mods/noisiumed-fabric-3.1.0+mc26.3.jar"
+hash = "8ee507428247b34b1f63b80df05ab05c35b0ddb2c1ef16661f158929d68fad39"
 
 [[files]]
 file = "mods/notenoughanimations-fabric-1.12.8-mc26.3.jar"
@@ -951,6 +1171,14 @@ hash = "2d4a8abd7f7b66daa5073bf5ea2871b3f2d94864d2497d945f71cc961980aaa6"
 [[files]]
 file = "mods/sodium-fabric-0.9.2+mc26.3.jar.disabled"
 hash = "87a5bb39f7e6e41106e77f122f82fc93f9d3bc0b6ebcb746b314172a446a287a"
+
+[[files]]
+file = "mods/sodium-fabric-0.9.2+mc26.3.jar.duplicate"
+hash = "87a5bb39f7e6e41106e77f122f82fc93f9d3bc0b6ebcb746b314172a446a287a"
+
+[[files]]
+file = "mods/sodium-fabric-0.9.4+mc26.3.jar"
+hash = "eaabe835d00c45d27fecdaeb41f4a1d8b2152882619f8732b0f4a8c79667462f"
 
 [[files]]
 file = "mods/sound-physics-remastered-fabric-1.5.5+26.3.jar"
@@ -1005,6 +1233,18 @@ file = "mods/waystones-fabric-26.3-26.3.0.4.jar"
 hash = "9febf8b545df32137f3ce7f7f5cfeb51594b50cf53ee37c2c0cb5012ca0fc030"
 
 [[files]]
+file = "mods/xaerominimap-fabric-26.3-26.6.8.jar"
+hash = "b76cbd7f2cde8f03dc5087a81279f260dd538dad2ae700fb6cb2f593e9cda9b0"
+
+[[files]]
+file = "mods/xaeroworldmap-fabric-26.3-1.47.10.jar"
+hash = "c7600002c16e9b139da1be79b75d3215c96f350cc577bf678ce61da6e2504d46"
+
+[[files]]
+file = "mods/xmmp-1.3.0+26.2-fabric.jar"
+hash = "684bcb78a799e91f93a88f28823726f04fb21f7ba475200169e8527b53a8f371"
+
+[[files]]
 file = "mods/yet_another_config_lib_v3-3.9.12+26.3-fabric.jar"
 hash = "58f92e6ba2aa8953ef173678f77fb75905f45c60896a9c71b22463baacdd7454"
 
@@ -1013,9 +1253,89 @@ file = "resourcepacks/7lPusheen-GUI-fl1.4.2.zip"
 hash = "43751b15b6d27738ab97cd7afbe7a68d1566ccaa221a30447306884e91519aa2"
 
 [[files]]
+file = "resourcepacks/A Very Minecraft Christmas 1.4.0 - 26.3.zip"
+hash = "12aee7bb74cd65cdabf911cfad548c5e1210d6683e5248541c63fb513f4f4e39"
+
+[[files]]
+file = "resourcepacks/Animated Axolotl Totem - Colour Options.zip"
+hash = "9792030a2242a9a49427549f3e3137517dfd8ee1b0196b2227552ffb34f16bfe"
+
+[[files]]
+file = "resourcepacks/Animated Pufferfish Totem.zip"
+hash = "3cbca789586ada0831f8bb6dfc1d7d54562ba170d6573c9d631dbdbc3647ccf7"
+
+[[files]]
+file = "resourcepacks/Better Lanterns v1.4.1 - 26.4.zip"
+hash = "f3069a7499549461a178737e0077d76b995ce1049d770abb13d07af3e56df546"
+
+[[files]]
+file = "resourcepacks/Better-Leaves-9.6.zip"
+hash = "cbeeccd774f910ed270dbe9651d789a8f785d055499f846e466d86f9cae91e90"
+
+[[files]]
+file = "resourcepacks/Blue Netherite[1.2.1].zip"
+hash = "d67740dffd0f9d332f57adb0aceb9ae343c6d63a6c8f85f122237f2eb920aaf4"
+
+[[files]]
+file = "resourcepacks/ChristmasPack_26.3_v3.3.zip"
+hash = "e929d1355914c3547bdb55def0855887252e1ad3744ee5689f9d51c53e1225fb"
+
+[[files]]
+file = "resourcepacks/Clean Connected Glass [1.20-26.x].zip"
+hash = "240b53ef8c6bd5179cd8871776ce30ac8e36e4febd16df445bb228ef004dfcc1"
+
+[[files]]
+file = "resourcepacks/Dramatic Skys Demo 1.5.3.36.6.zip"
+hash = "4473fd8d55b03d47fa9cc4db5fe6a81b6c43cc570d6d1cae58b427590a3f15ba"
+
+[[files]]
+file = "resourcepacks/EvenBetterEnchants_v3_1.21.5+.zip"
+hash = "111b09481dc2e1153f8bdae530fbe0ae3028113fef154e46ab43ceafe7910dc8"
+
+[[files]]
+file = "resourcepacks/FA+All_Extensions-v1.10.3.zip"
+hash = "4e55d91383dfefac6913496fb7cdb3a218b7f44b6ebe35266d422a4af2d5eadf"
+
+[[files]]
+file = "resourcepacks/FA+Player-v1.1.zip"
+hash = "9ee3ae5b2fe5cd980e4041429dc66d88243f5f2420e2814e5361c746ad937f33"
+
+[[files]]
+file = "resourcepacks/Faithful 64x - Release 16.zip"
+hash = "d6d727479a5e331e4484d73935add016f7332a5ed70ab814f8e0b2ee622cbd2e"
+
+[[files]]
+file = "resourcepacks/Fresh Food.zip"
+hash = "fd18a1de1642527c903c36ee471b1cd980e45e142838626dc8239888f36d20aa"
+
+[[files]]
+file = "resourcepacks/FreshAnimations_v1.11.3_26.1+.zip"
+hash = "5bfd33ea9e9bcb919ce5da89929b64556c79a6a57be1a3d4a96072a5e92c8383"
+
+[[files]]
+file = "resourcepacks/Icons v.1.14.zip"
+hash = "a3c4cf58ed15e3abb8e607de23a018edc6cce0600970d0908ebf8498a3445e0c"
+
+[[files]]
+file = "resourcepacks/LowOnFire v26.2§8.zip"
+hash = "25fc89fedc6d47fe2480a60910c65c8fd8b50121aaab919933e47cc6ba730a67"
+
+[[files]]
 file = "resourcepacks/Pusheen_GUI_Muted_26.3.zip"
 hash = "ae26a0b2d92ed0802df64e877c1b70ad916bf2f50f02976a5a752fe4f6b7f2d7"
 
 [[files]]
+file = "resourcepacks/Refined Buckets 3.0.zip"
+hash = "57b75edd25d2f2e275813c42c9c97ed610d16000af64871a728e35796667ca45"
+
+[[files]]
+file = "resourcepacks/Round-Trees-8.4.zip"
+hash = "d1d17ff961f7dbab8982c2e0ba23e9985ce04554e5776794e4035934c2856538"
+
+[[files]]
 file = "resourcepacks/Strawberry_Cafe_UI_26.3.zip"
 hash = "275cdf042382788995f42d19c2589d5988313b41797c9afcd311da9f6c387e47"
+
+[[files]]
+file = "resourcepacks/file.christmas 26.x.zip"
+hash = "1f309bb2641bc8a58e35baf3696cf808b225cf6c16a44225540a522b10db36d5"
